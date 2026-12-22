@@ -2,7 +2,7 @@ numpy==2.4.0
 pandas==2.3.3
 torch==2.9.1
 openai
-transformers==4.57.3
+transformers==5.25.0
 datasets==4.4.2
 bert-score==0.3.13
 bitsandbytes==0.49.0
