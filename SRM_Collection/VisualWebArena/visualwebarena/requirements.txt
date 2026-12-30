@@ -99,7 +99,7 @@ psutil==7.2.1
 ptyprocess==0.7.0
 pure-eval==0.2.3
 py==1.11.0
-pyarrow==22.0.0
+pyarrow==26.0.1
 pydantic==2.12.5
 pydantic_core==2.41.5
 pyee==13.0.0
